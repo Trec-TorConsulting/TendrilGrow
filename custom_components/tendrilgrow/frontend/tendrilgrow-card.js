@@ -7724,13 +7724,13 @@ Provide direct, actionable, professional agronomic advice grounded strictly in t
 }
 
 // Register Custom Elements
-customElements.define("tendrilgrow-twin-card", TendrilGrowTwinCard);
-customElements.define("tendrilgrow-overview-card", TendrilGrowOverviewCard);
-customElements.define("tendrilgrow-trends-card", TendrilGrowTrendsCard);
-customElements.define("tendrilgrow-schedules-card", TendrilGrowSchedulesCard);
-customElements.define("tendrilgrow-plan-card", TendrilGrowPlanCard);
-customElements.define("tendrilgrow-advisor-card", TendrilGrowAdvisorCard);
-customElements.define("tendrilgrow-chat-card", TendrilGrowChatCard);
+if (!customElements.get("tendrilgrow-twin-card")) customElements.define("tendrilgrow-twin-card", TendrilGrowTwinCard);
+if (!customElements.get("tendrilgrow-overview-card")) customElements.define("tendrilgrow-overview-card", TendrilGrowOverviewCard);
+if (!customElements.get("tendrilgrow-trends-card")) customElements.define("tendrilgrow-trends-card", TendrilGrowTrendsCard);
+if (!customElements.get("tendrilgrow-schedules-card")) customElements.define("tendrilgrow-schedules-card", TendrilGrowSchedulesCard);
+if (!customElements.get("tendrilgrow-plan-card")) customElements.define("tendrilgrow-plan-card", TendrilGrowPlanCard);
+if (!customElements.get("tendrilgrow-advisor-card")) customElements.define("tendrilgrow-advisor-card", TendrilGrowAdvisorCard);
+if (!customElements.get("tendrilgrow-chat-card")) customElements.define("tendrilgrow-chat-card", TendrilGrowChatCard);
 
 // Register in Home Assistant Lovelace Card Picker
 window.customCards = window.customCards || [];
